@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-24",
+  "count": 20,
+  "words": [
+    {
+      "word": "Catastrophe",
+      "pron": "kuh-TAS-truh-fee",
+      "meaning": "A sudden event that causes great damage, suffering, or destruction.",
+      "example": "The flood was a catastrophe that left thousands of families homeless."
+    },
+    {
+      "word": "Chronological",
+      "pron": "kron-uh-LOJ-ih-kul",
+      "meaning": "Arranged in the order that things happened, from earliest to latest.",
+      "example": "The museum displayed the artifacts in chronological order, from the oldest to the newest."
+    },
+    {
+      "word": "Deciduous",
+      "pron": "dih-SIJ-oo-us",
+      "meaning": "Describes a tree that loses its leaves every year, usually in autumn.",
+      "example": "The oak is a deciduous tree, so its leaves turn brown and fall every autumn."
+    },
+    {
+      "word": "Elastic",
+      "pron": "ih-LAS-tik",
+      "meaning": "Able to stretch and then return to its original shape.",
+      "example": "The elastic waistband on the trousers stretched easily to fit comfortably."
+    },
+    {
+      "word": "Fiscal",
+      "pron": "FIS-kul",
+      "meaning": "Relating to government money, taxes, or public spending.",
+      "example": "The government announced new fiscal policies to control taxes and spending."
+    },
+    {
+      "word": "Herbivore",
+      "pron": "HUR-bih-vor",
+      "meaning": "An animal that eats only plants.",
+      "example": "The rabbit is a herbivore that survives entirely on grass and leaves."
+    },
+    {
+      "word": "Hibernate",
+      "pron": "HY-bur-nayt",
+      "meaning": "To spend the winter in a deep, sleep-like state to save energy.",
+      "example": "Bears hibernate through the coldest months, living off the fat they stored in autumn."
+    },
+    {
+      "word": "Infrastructure",
+      "pron": "IN-fruh-struk-chur",
+      "meaning": "The basic systems and structures, like roads, bridges, and power lines, that a country or city needs to function.",
+      "example": "The government invested heavily in infrastructure, building new roads and bridges across the region."
+    },
+    {
+      "word": "Insulate",
+      "pron": "IN-suh-layt",
+      "meaning": "To cover or surround something to prevent heat, cold, electricity, or sound from passing through.",
+      "example": "Workers insulated the attic with thick material to keep the house warm in winter."
+    },
+    {
+      "word": "Migratory",
+      "pron": "MY-gruh-tor-ee",
+      "meaning": "Describes animals that travel from one region to another with the changing seasons.",
+      "example": "The migratory geese flew south every winter to escape the cold."
+    },
+    {
+      "word": "Monopoly",
+      "pron": "muh-NOP-uh-lee",
+      "meaning": "Complete control over a product or service by a single company, with no competition.",
+      "example": "The old railway company had a monopoly on train travel across the entire country."
+    },
+    {
+      "word": "Mutation",
+      "pron": "myoo-TAY-shun",
+      "meaning": "A change in an organism's genes that can be passed on to future generations.",
+      "example": "A random mutation gave some insects a color that helped them hide from predators."
+    },
+    {
+      "word": "Porous",
+      "pron": "POR-us",
+      "meaning": "Having many tiny holes that let liquid or air pass through.",
+      "example": "The porous rock soaked up rainwater like a sponge."
+    },
+    {
+      "word": "Prototype",
+      "pron": "PROH-tuh-type",
+      "meaning": "The first version of something new, built to test an idea before making the final product.",
+      "example": "The engineers tested the prototype of the electric car before mass production began."
+    },
+    {
+      "word": "Reservoir",
+      "pron": "REZ-ur-vwahr",
+      "meaning": "A large natural or artificial lake used for storing water.",
+      "example": "The city's drinking water comes from a huge reservoir in the mountains."
+    },
+    {
+      "word": "Sediment",
+      "pron": "SED-uh-munt",
+      "meaning": "Small solid pieces of matter, like sand or mud, that settle at the bottom of a liquid.",
+      "example": "After the storm, thick sediment settled at the bottom of the river."
+    },
+    {
+      "word": "Subsidy",
+      "pron": "SUB-sih-dee",
+      "meaning": "Money given by the government to help lower the cost of something.",
+      "example": "The government gave farmers a subsidy to help them buy new equipment."
+    },
+    {
+      "word": "Symmetry",
+      "pron": "SIM-ih-tree",
+      "meaning": "When two halves of something match each other exactly in size and shape.",
+      "example": "The butterfly's wings show perfect symmetry, with matching patterns on each side."
+    },
+    {
+      "word": "Terrain",
+      "pron": "tuh-RAYN",
+      "meaning": "The physical features of an area of land, such as hills, rocks, or forests.",
+      "example": "The hikers struggled to cross the rocky terrain of the mountain."
+    },
+    {
+      "word": "Vaccinate",
+      "pron": "VAK-sih-nayt",
+      "meaning": "To give someone a substance that protects them from a disease.",
+      "example": "The nurse will vaccinate every student against the flu before winter begins."
+    }
+  ]
+}
